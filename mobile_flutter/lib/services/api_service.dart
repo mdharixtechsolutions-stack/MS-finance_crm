@@ -19,7 +19,7 @@ class ApiService {
 
   static const String baseUrl = String.fromEnvironment(
     'API_URL',
-    defaultValue: 'https://msfinance.harixtechsolutions.com',
+    defaultValue: 'https://msfin.harixtechsolutions.com',
   );
 
   static const String _sessionKey = '360auto_mobile_session_v1';
