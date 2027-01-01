@@ -16,22 +16,6 @@ class AppIconSpec {
 class AppIcons {
   AppIcons._();
 
-  static const String safLogoSvg = '''
-<svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="safBg" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0B3B83"/>
-      <stop offset="1" stop-color="#0878E8"/>
-    </linearGradient>
-  </defs>
-  <rect width="48" height="48" rx="13" fill="url(#safBg)"/>
-  <path d="M12 20C14.8 14.2 20.1 11 24 11C27.9 11 33.2 14.2 36 20" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round"/>
-  <path d="M29.5 12.2C32.3 13.8 34.6 16.5 36 20" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round"/>
-  <text x="24" y="31" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="0.5">SAF</text>
-  <rect x="15" y="35" width="18" height="2.6" rx="1.3" fill="#FBBF24"/>
-</svg>
-''';
-
   static const String _users = '''
 <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
   <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -323,11 +307,18 @@ class SafLogo extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Image.asset(
-      'assets/ms_finance_logo.png',
+    return Container(
       width: size,
       height: size,
-      fit: BoxFit.contain,
+      padding: EdgeInsets.all(size * 0.1),
+      decoration: BoxDecoration(
+        color: const Color(0xFF0B172A),
+        borderRadius: BorderRadius.circular(size * 0.24),
+      ),
+      child: Image.asset(
+        'assets/ms_finance_logo.png',
+        fit: BoxFit.contain,
+      ),
     );
   }
 }

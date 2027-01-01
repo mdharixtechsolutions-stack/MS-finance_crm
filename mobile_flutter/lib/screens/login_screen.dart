@@ -138,7 +138,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   children: [
                     const Align(
                       alignment: Alignment.centerLeft,
-                      child: SafLogo(size: 54),
+                      child: SafLogo(size: 68),
                     ),
                     const SizedBox(height: 14),
                     const Text(

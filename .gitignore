@@ -9,3 +9,8 @@ server/releases/*.previous-*.apk
 *.log
 .env*
 !.env.example
+server/data/db.json
+server/uploads/
+mobile/.expo/
+
+ms-finance-deploy.tar.gz

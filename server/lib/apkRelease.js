@@ -133,9 +133,11 @@ export async function inspectApkDirectory(directoryPath, preferredFilePath = '')
   });
   const priority = (fileName) => {
     const name = fileName.toLowerCase();
-    if (name === '360auto-admin.apk') return 0;
-    if (name === '360auto.apk') return 1;
-    return 2;
+    if (name === 'ms-finance-admin.apk' || name === 'ms finance-admin.apk') return 0;
+    if (name === 'ms-finance.apk' || name === 'ms finance.apk') return 1;
+    if (name === '360auto-admin.apk') return 2;
+    if (name === '360auto.apk') return 3;
+    return 4;
   };
   uniqueCandidates.sort((left, right) => (
     Number(right.isPreferred) - Number(left.isPreferred)
